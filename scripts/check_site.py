@@ -89,7 +89,7 @@ for path, page in pages.items():
         elif url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
             errors.append(f"Missing fragment: {path}: {href}")
 
-pdf = PdfReader(str(ROOT / "documents/Amir_CV_2026.pdf"))
+pdf = PdfReader(str(ROOT / "documents/Amir_CV_2026_En.pdf"))
 pdf_text = " ".join(page.extract_text() for page in pdf.pages)
 normalize = lambda text: re.sub(r"\s+", " ", text).strip()
 pdf_text = normalize(pdf_text)
@@ -101,7 +101,7 @@ for pub in publications:
         assert pub["id"] in publication_page.ids, f"Publication missing from website: {pub['id']}"
     else:
         assert pub["id"] not in publication_page.ids, f"Under-review work should not appear in Publications: {pub['id']}"
-assert len(pdf.pages) > 0, "The CV PDF must contain at least one page."
+assert len(pdf.pages) > 0, "The resume PDF must contain at least one page."
 assert all(page.extract_text().strip() for page in pdf.pages), "PDF contains an empty/image-only page."
 assert "amir.mhm.ee@gmail.com" in pdf_text
 assert pdf.pages[0].extract_text().lstrip().startswith("Amirmohammad Mohammadi"), "PDF reading order should start with the name."
@@ -110,7 +110,9 @@ assert not (SITE / "blog").exists(), "Empty blog must not be published."
 assert not (SITE / "scripts").exists(), "Build tools must not be published."
 assert not (SITE / "aboutme").exists(), "The About page has been removed."
 assert not (SITE / "amirmmohammadi/aboutme").exists(), "The old About redirect has been removed."
-assert (SITE / "documents/Amir_CV_2026.pdf").read_bytes() == (ROOT / "documents/Amir_CV_2026.pdf").read_bytes()
+assert (SITE / "documents/Amir_CV_2026_En.pdf").read_bytes() == (ROOT / "documents/Amir_CV_2026_En.pdf").read_bytes()
+assert not (ROOT / "documents/Amir_CV_2026.pdf").exists(), "The previous PDF has been replaced by the resume."
+assert not (SITE / "documents/Amir_CV_2026.pdf").exists(), "The previous PDF must not be published."
 legacy_cv = Path("amirmmohammadi/documents/Amir_CV_2026.pdf")
 assert not (ROOT / legacy_cv).exists(), "Keep only the current CV; do not recreate a legacy copy."
 assert not (SITE / legacy_cv).exists(), "The old CV must not be published."

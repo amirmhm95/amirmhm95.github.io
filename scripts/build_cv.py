@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Import an author-supplied PDF unchanged; never regenerate or restyle it.
 
-Usage: python3 scripts/build_cv.py /path/to/Amir_CV_2026.pdf
-Only documents/Amir_CV_2026.pdf is updated. No legacy copy is created.
+Usage: python3 scripts/build_cv.py /path/to/Amir_CV_2026_En.pdf
+Only documents/Amir_CV_2026_En.pdf is updated. No legacy copy is created.
 """
 from pathlib import Path
 import argparse
@@ -22,7 +22,7 @@ reader = PdfReader(str(source))
 page_count = len(reader.pages)
 if not page_count:
     parser.error("The supplied PDF has no pages.")
-destination = ROOT / "documents/Amir_CV_2026.pdf"
+destination = ROOT / "documents/Amir_CV_2026_En.pdf"
 if source != destination.resolve():
     shutil.copy2(source, destination)
 assert source.read_bytes() == original, "The source must remain unchanged."

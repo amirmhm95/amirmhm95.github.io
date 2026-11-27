@@ -73,7 +73,7 @@ try:
                 assert layout["footerBottom"] >= layout["viewportHeight"] - 1, (route, width, "footer above viewport bottom", layout)
                 assert not layout["badImages"], (route, layout["badImages"])
                 assert page.locator("a[download]").count() == 0
-                assert page.locator("nav[aria-label='Main navigation'] a").last.get_attribute("href") == BASE + "/documents/Amir_CV_2026.pdf"
+                assert page.locator("nav[aria-label='Main navigation'] a").last.get_attribute("href") == BASE + "/documents/Amir_CV_2026_En.pdf"
                 results.append({"route": route, "width": width, "layout": "pass"})
                 if width in (375, 1440):
                     if route in ("/", "/research/", "/publications/", "/cv/"):
@@ -107,7 +107,7 @@ try:
         page.keyboard.press("Tab")
         page.keyboard.press("Tab")
         assert page.evaluate("document.activeElement.className") == "wordmark"
-        for name in ("Home", "Research", "Publications", "CV"):
+        for name in ("Home", "Research", "Publications", "Resume"):
             page.keyboard.press("Tab")
             assert page.evaluate("document.activeElement.textContent") == name
             outline = page.evaluate("getComputedStyle(document.activeElement).outlineWidth")

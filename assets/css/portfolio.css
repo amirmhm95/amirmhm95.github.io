@@ -1051,7 +1051,7 @@ body > .site-header,body > .site-footer {
     padding: 1rem
   }
   .site-header nav ul {
-    gap: .1rem 1.25rem
+    gap: .1rem 1rem
   }
   .cv-access {
     padding: 1.5rem

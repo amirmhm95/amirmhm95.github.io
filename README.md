@@ -13,14 +13,14 @@ A static Jekyll site with a custom, accessible portfolio layout. The active page
 | Publications, author order, status, resource links | `_data/publications.yml` |
 | Homepage | `index.html` |
 | Research summaries | `_pages/research.html` |
-| HTML CV, publication list | `_pages/` |
+| HTML resume, publication list | `_pages/` |
 | Navigation | `_data/navigation.yml` |
 | Active template and components | `_layouts/portfolio.html`, `_includes/portfolio/` |
 | Active styles | `assets/css/portfolio.css` |
 | Site address, update date, indexing | `_config.yml` |
-| Public PDF | `documents/Amir_CV_2026.pdf` |
+| Public PDF | `documents/Amir_CV_2026_En.pdf` |
 
-Use `relative_url` for internal links and `absolute_url` for canonical/social URLs. Keep `url: https://amirmhm95.github.io` and `baseurl: ""` together unless the hosting address changes. The CV navigation item opens the PDF directly; `/cv/` remains an accessible HTML overview. PDF links do not use a download attribute. The About page has been removed, and Publications lists only peer-reviewed papers. The unused blog is excluded from the build and sitemap.
+Use `relative_url` for internal links and `absolute_url` for canonical/social URLs. Keep `url: https://amirmhm95.github.io` and `baseurl: ""` together unless the hosting address changes. The Resume navigation item opens the PDF directly; `/cv/` remains an accessible HTML overview titled Resume. PDF links do not use a download attribute. The About page has been removed, and Publications lists only peer-reviewed papers. The unused blog is excluded from the build and sitemap.
 
 Publication author order and review status must be checked before updates. Website content is maintained separately from the author-supplied PDF. Keep `updated` and `last_modified_at` in `_config.yml` current when updating website content. The website uses Gmail for all contact links. The final examination and expected graduation date are recorded separately; the degree is not presented as conferred.
 
@@ -44,13 +44,13 @@ bash scripts/site.sh build
 
 The generated `_site/` directory is ignored. Never commit `.tools/`, `.bundle/`, or generated review screenshots. npm is not required for the active portfolio. The old npm scripts and theme templates are retained only for the earlier theme.
 
-## Replace the PDF CV
+## Replace the PDF resume
 
-The public CV is an author-supplied PDF. Its fonts, layout, metadata, and contents are preserved exactly. Neither the comprehensive Pages document nor the source PDF is modified.
+The public resume is an author-supplied PDF. Its fonts, layout, metadata, and contents are preserved exactly. Neither the comprehensive Pages document nor the source PDF is modified.
 
-Replace `documents/Amir_CV_2026.pdf`, keeping that filename, then commit and push. No import, synchronization, or local build command is required. The normal GitHub Pages build publishes this file unchanged.
+Replace `documents/Amir_CV_2026_En.pdf`, keeping that filename, then commit and push. No import, synchronization, or local build command is required. The normal GitHub Pages build publishes this file unchanged.
 
-This is the only CV PDF maintained in the source. There is no old-address copy, and the HTML CV link does not hardcode a page count. Website biography/publication data is maintained independently from the author-edited PDF.
+This is the only resume PDF maintained in the source. The previous `documents/Amir_CV_2026.pdf` has been removed. There is no old-address copy, and the HTML resume link does not hardcode a page count. Website biography/publication data is maintained independently from the author-edited PDF.
 
 ## Verify changes
 
@@ -83,12 +83,12 @@ Then update this local checkout’s remote (not global Git settings):
 git remote set-url origin https://github.com/amirmhm95/amirmhm95.github.io.git
 ```
 
-The former `/amirmmohammadi/` homepage and its Research, Publications, and CV overview routes redirect to the corresponding root routes. These redirect pages are excluded from the sitemap. Both About routes and the old `/amirmmohammadi/documents/Amir_CV_2026.pdf` copy have been removed; all current CV links use `/documents/Amir_CV_2026.pdf`.
+The former `/amirmmohammadi/` homepage and its Research, Publications, and resume overview routes redirect to the corresponding root routes. These redirect pages are excluded from the sitemap. Both About routes and the old `/amirmmohammadi/documents/Amir_CV_2026.pdf` copy have been removed; all current resume links use `/documents/Amir_CV_2026_En.pdf`.
 
 ## Publishing
 
 **No deployment is initiated by these scripts.** Review and push the source changes yourself. Keep the repository's existing GitHub Pages settings; the source files do not change those settings. If Pages is configured to build from `master` at the repository root, pushing to that source branch will trigger GitHub's normal Pages build. Confirm the configured publishing source in GitHub → Settings → Pages before changing it.
 
-The validation workflow runs on pull requests or manual dispatch and has read-only repository permissions. It does not publish the website. After your push, check the Pages build, then open the homepage, Research, Publications, CV, and PDF links on the public address.
+The validation workflow runs on pull requests or manual dispatch and has read-only repository permissions. It does not publish the website. After your push, check the Pages build, then open the homepage, Research, Publications, Resume, and PDF links on the public address.
 
 Preserve `LICENSE` and attribution for retained third-party theme code and research figures.

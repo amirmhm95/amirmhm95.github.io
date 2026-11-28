@@ -110,6 +110,8 @@ assert not (SITE / "blog").exists(), "Empty blog must not be published."
 assert not (SITE / "scripts").exists(), "Build tools must not be published."
 assert not (SITE / "aboutme").exists(), "The About page has been removed."
 assert not (SITE / "amirmmohammadi/aboutme").exists(), "The old About redirect has been removed."
+assert not (SITE / "research").exists(), "The Research page has been removed."
+assert not (SITE / "amirmmohammadi/research").exists(), "The old Research redirect has been removed."
 assert (SITE / "documents/Amir_CV_2026_En.pdf").read_bytes() == (ROOT / "documents/Amir_CV_2026_En.pdf").read_bytes()
 assert not (ROOT / "documents/Amir_CV_2026.pdf").exists(), "The previous PDF has been replaced by the resume."
 assert not (SITE / "documents/Amir_CV_2026.pdf").exists(), "The previous PDF must not be published."
@@ -120,7 +122,7 @@ sitemap = (SITE / "sitemap.xml").read_text()
 assert "amirmmohammadi.github.io" not in sitemap
 assert "/blog/" not in sitemap
 if base == "":
-    for route in ("", "research/", "publications/", "cv/"):
+    for route in ("", "publications/", "cv/"):
         legacy = pages[SITE / "amirmmohammadi" / route / "index.html"]
         expected = origin + "/" + route
         assert legacy.canonicals == [expected]

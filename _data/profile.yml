@@ -14,8 +14,5 @@ website: https://amirmhm95.github.io/
 cv: /documents/Amir_CV_2026_En.pdf
 graduation: Expected to graduate in December 2026.
 focus: Machine learning, deep learning, computer vision, and AI for health; foundation models, multimodal learning, and physiological modeling.
-summary: Hi, I’m Amir, a computer scientist specializing in machine learning and AI. My work spans foundation models, efficient adaptation, physics-informed modeling, and algorithm development and evaluation for AI-enhanced digital health and Earth observation applications. Feel free to explore my research.
+summary: Hi, I’m Amir, a researcher in machine learning. My work spans deep learning algorithms and applications, including foundation models, parameter-efficient fine-tuning, and physics-informed modeling for digital health and Earth observation.
 exam: Passed the PhD final examination in October 2026.
-featured_publications:
-- histology
-- hpt

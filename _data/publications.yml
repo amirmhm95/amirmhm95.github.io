@@ -11,10 +11,6 @@
   year: 2026
   status: Published
   group: peer_reviewed
-  image: /assets/images/research/method-from-pdf.png
-  image_alt: The supplied method figure shows image and text encoding, multiple instance learning, visual adaptation, task residuals, and slide-level prediction.
-  summary: Frozen pathology encoders and small adaptation modules predict ethanol drinking status from nonhuman primate liver slides, reaching 78.1% mean balanced accuracy with four training subjects per class.
-  feature_title: Evaluating parameter-efficient vision-language modeling for few-shot computational pathology
   links:
   - label: Paper
     url: https://arxiv.org/abs/2611.17105
@@ -26,17 +22,12 @@
   - A. Van Dine
   - J. Peeples
   venue: IEEE International Geoscience and Remote Sensing Symposium
-  feature_venue: IEEE International Geoscience and Remote Sensing Symposium
   year: 2026
   status: Published
   group: peer_reviewed
-  image: /assets/images/research/histogram-tuning-diagram.png
-  image_alt: A trainable histogram branch adds distributional information alongside a frozen Transformer self-attention block.
-  summary: Learnable histogram modules adapt frozen Transformers to passive and active sonar classification, reaching 91.8% mean accuracy on VTUAD with 153,000 trainable parameters.
   links:
   - label: Paper
     url: https://ieeexplore.ieee.org/abstract/document/11730373
-  feature_title: Distribution-guided parameter-efficient tuning for waveform-based sensing
 - id: ssatkd
   title: Structural and Statistical Audio Texture Knowledge Distillation for Acoustic Classification
   authors:
@@ -114,17 +105,12 @@
   status: Published
   group: peer_reviewed
   doi: 10.1038/s41746-023-00853-4
-  image: /assets/images/research/physics-informed.webp
-  image_alt: A neural network combines supervised and physiology-based losses to estimate blood pressure from bioimpedance.
-  summary: Development of physics-informed neural networks for cuffless blood-pressure estimation, with a 15 times reduction in ground truth labels.
   links:
   - label: Paper
     url: https://www.nature.com/articles/s41746-023-00853-4
   - label: PDF
     url: https://www.nature.com/articles/s41746-023-00853-4.pdf
-  feature_title: Physics-informed physiological modeling
 - id: stress
-  feature_title: Integrated wearable sensor for mental stress detection
   title: An Integrated Human Stress Detection Sensor Using Supervised Algorithms
   authors:
   - A. Mohammadi
@@ -135,9 +121,6 @@
   status: Published
   group: peer_reviewed
   doi: 10.1109/JSEN.2022.3157795
-  image: /assets/images/research/wearable-sensing.webp
-  image_alt: Integrated wearable electronics connect ECG and electrodermal sensing to a Bluetooth Low Energy controller.
-  summary: A low-power ECG/EDA sensor combines physiological measurements with machine learning, achieving 94.4% mean stress-classification accuracy in an 18-participant study and up to 70 hours of battery life.
   links:
   - label: Paper
     url: https://doi.org/10.1109/JSEN.2022.3157795

@@ -8,11 +8,10 @@ A static Jekyll site with a custom, accessible portfolio layout. The active page
 
 | Content | Source |
 | --- | --- |
-| Name, contact links, research summary, PDF URL, featured publications | `_data/profile.yml` |
+| Name, contact links, intro paragraph, PDF URL | `_data/profile.yml` |
 | Education, experience, skills, service, awards | `_data/cv.yml` |
 | Publications, author order, status, resource links | `_data/publications.yml` |
 | Homepage | `index.html` |
-| Research summaries | `_pages/research.html` |
 | HTML resume, publication list | `_pages/` |
 | Navigation | `_data/navigation.yml` |
 | Active template and components | `_layouts/portfolio.html`, `_includes/portfolio/` |
@@ -83,12 +82,12 @@ Then update this local checkout’s remote (not global Git settings):
 git remote set-url origin https://github.com/amirmhm95/amirmhm95.github.io.git
 ```
 
-The former `/amirmmohammadi/` homepage and its Research, Publications, and resume overview routes redirect to the corresponding root routes. These redirect pages are excluded from the sitemap. Both About routes and the old `/amirmmohammadi/documents/Amir_CV_2026.pdf` copy have been removed; all current resume links use `/documents/Amir_CV_2026_En.pdf`.
+The former `/amirmmohammadi/` homepage and its Publications and resume overview routes redirect to the corresponding root routes. These redirect pages are excluded from the sitemap. Both About and Research routes and the old `/amirmmohammadi/documents/Amir_CV_2026.pdf` copy have been removed; all current resume links use `/documents/Amir_CV_2026_En.pdf`.
 
 ## Publishing
 
 **No deployment is initiated by these scripts.** Review and push the source changes yourself. Keep the repository's existing GitHub Pages settings; the source files do not change those settings. If Pages is configured to build from `master` at the repository root, pushing to that source branch will trigger GitHub's normal Pages build. Confirm the configured publishing source in GitHub → Settings → Pages before changing it.
 
-The validation workflow runs on pull requests or manual dispatch and has read-only repository permissions. It does not publish the website. After your push, check the Pages build, then open the homepage, Research, Publications, Resume, and PDF links on the public address.
+The validation workflow runs on pull requests or manual dispatch and has read-only repository permissions. It does not publish the website. After your push, check the Pages build, then open the homepage, Publications, Resume, and PDF links on the public address.
 
 Preserve `LICENSE` and attribution for retained third-party theme code and research figures.

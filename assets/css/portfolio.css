@@ -239,13 +239,6 @@ body > .site-header,body > .site-footer {
   color: var(--accent)
 }
 
-.hero-affiliation {
-  color: var(--muted);
-  font-size: .94rem;
-  line-height: 1.6;
-  margin: -.35rem 0 1.5rem;
-}
-
 .hero-description {
   max-width: 60ch;
   color: var(--muted);
@@ -766,6 +759,7 @@ body > .site-header,body > .site-footer {
 }
 
 .cv-access h2 {
+  margin: 0;
   font-size: 1.6rem;
   letter-spacing: -.02em
 }
